@@ -1,3 +1,9 @@
 node_modules
 
 catalyst.json
+
+# Next Js
+.next
+
+# Misc 
+.DS_Store
