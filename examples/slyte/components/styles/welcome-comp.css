@@ -1,0 +1,360 @@
+:root {
+	--w-bg: #fbfcfd;
+	--w-surface: #ffffff;
+	--w-ink: #0f172a;
+	--w-body: #475569;
+	--w-muted: #64748b;
+	--w-border: #e2e8f0;
+	--w-border-hover: #94a3b8;
+	--w-grid-line: rgba(15, 23, 42, 0.04);
+	--w-code-bg: #f1f5f9;
+	--w-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+	--w-shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.06);
+	--w-blue: #0284c7;
+	--w-green: #16a34a;
+	--w-amber: #d97706;
+	--w-rose: #dc2626;
+	--w-blue-bg: rgba(2, 132, 199, 0.08);
+	--w-blue-ring: rgba(2, 132, 199, 0.2);
+	--w-blue-glow: rgba(2, 132, 199, 0.12);
+	--w-green-bg: rgba(22, 163, 74, 0.08);
+	--w-green-ring: rgba(22, 163, 74, 0.2);
+	--w-green-glow: rgba(22, 163, 74, 0.12);
+	--w-amber-bg: rgba(217, 119, 6, 0.08);
+	--w-amber-ring: rgba(217, 119, 6, 0.2);
+	--w-amber-glow: rgba(217, 119, 6, 0.12);
+	--w-rose-bg: rgba(220, 38, 38, 0.08);
+	--w-rose-ring: rgba(220, 38, 38, 0.2);
+	--w-rose-glow: rgba(220, 38, 38, 0.12);
+	--w-link: #0284c7;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--w-bg: #0b0f19;
+		--w-surface: rgba(15, 23, 42, 0.65);
+		--w-ink: #f8fafc;
+		--w-body: #94a3b8;
+		--w-muted: #64748b;
+		--w-border: rgba(255, 255, 255, 0.08);
+		--w-border-hover: rgba(255, 255, 255, 0.22);
+		--w-grid-line: rgba(255, 255, 255, 0.035);
+		--w-code-bg: rgba(255, 255, 255, 0.06);
+								--w-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+		--w-shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.4);
+		--w-blue-bg: rgba(56, 189, 248, 0.1);
+		--w-blue-ring: rgba(56, 189, 248, 0.25);
+		--w-blue-glow: rgba(56, 189, 248, 0.15);
+		--w-green-bg: rgba(74, 222, 128, 0.1);
+		--w-green-ring: rgba(74, 222, 128, 0.25);
+		--w-green-glow: rgba(74, 222, 128, 0.15);
+		--w-amber-bg: rgba(251, 191, 36, 0.1);
+		--w-amber-ring: rgba(251, 191, 36, 0.25);
+		--w-amber-glow: rgba(251, 191, 36, 0.15);
+		--w-rose-bg: rgba(251, 113, 133, 0.1);
+		--w-rose-ring: rgba(251, 113, 133, 0.25);
+		--w-rose-glow: rgba(251, 113, 133, 0.15);
+		--w-link: #38bdf8;
+	}
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+	min-height: 100%;
+	background-color: var(--w-bg);
+	color: var(--w-ink);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	-webkit-font-smoothing: antialiased;
+}
+
+#outlet {
+	min-height: 100vh;
+}
+
+welcome-comp {
+	display: block;
+	min-height: 100vh;
+	background-color: var(--w-bg);
+	background-image: 
+		radial-gradient(ellipse at 50% 0%, rgba(56, 189, 248, 0.06) 0%, transparent 65%),
+		linear-gradient(to bottom, var(--w-grid-line) 1px, transparent 1px),
+		linear-gradient(to right, var(--w-grid-line) 1px, transparent 1px);
+	background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+.welcome-page {
+	max-width: 860px;
+	margin: 0 auto;
+	padding: 4rem 1.5rem 5rem;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.welcome-header {
+	margin-bottom: 3rem;
+}
+
+.welcome-logo {
+	display: block;
+	height: auto;
+	max-width: 120px;
+	filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.25));
+}
+
+.welcome-container {
+	flex: 1;
+}
+
+.welcome-hero {
+	padding-bottom: 3.5rem;
+	border-bottom: 1px solid var(--w-border);
+}
+
+.welcome-title {
+	margin: 0;
+	font-size: 2.75rem;
+	font-weight: 700;
+	line-height: 1.12;
+	color: var(--w-ink);
+	letter-spacing: -0.025em;
+}
+
+@media (prefers-color-scheme: dark) {
+	.welcome-title {
+		background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+	}
+}
+
+.welcome-lead {
+	margin: 1.15rem 0 0;
+	font-size: 1.125rem;
+	line-height: 1.65;
+	color: var(--w-body);
+	max-width: 640px;
+}
+
+.welcome-section {
+	padding: 3rem 0;
+}
+
+.welcome-section-header h2 {
+	margin: 0;
+	font-size: 1.35rem;
+	font-weight: 600;
+	color: var(--w-ink);
+	letter-spacing: -0.015em;
+}
+
+.welcome-section-header p {
+	margin: 0.4rem 0 0;
+	font-size: 0.9375rem;
+	color: var(--w-muted);
+}
+
+.welcome-steps {
+	margin-top: 1.75rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.9rem;
+}
+
+.welcome-step {
+	display: flex;
+	align-items: flex-start;
+	gap: 1.25rem;
+	padding: 1.35rem 1.5rem;
+	background-color: var(--w-surface);
+	border: 1px solid var(--w-border);
+	border-radius: 10px;
+	text-decoration: none;
+	color: inherit;
+	box-shadow: var(--w-shadow);
+	transition: all 180ms ease;
+}
+
+.welcome-step:hover,
+.welcome-step:focus-visible {
+	transform: translateY(-2px);
+	outline: none;
+}
+
+.welcome-step-blue .welcome-step-badge {
+	color: var(--w-blue);
+	background-color: var(--w-blue-bg);
+	border: 1px solid var(--w-blue-ring);
+}
+.welcome-step-blue:hover,
+.welcome-step-blue:focus-visible {
+	border-color: var(--w-blue);
+	box-shadow: 0 6px 20px var(--w-blue-glow);
+}
+.welcome-step-blue:hover .welcome-step-arrow { color: var(--w-blue); }
+
+.welcome-step-green .welcome-step-badge {
+	color: var(--w-green);
+	background-color: var(--w-green-bg);
+	border: 1px solid var(--w-green-ring);
+}
+.welcome-step-green:hover,
+.welcome-step-green:focus-visible {
+	border-color: var(--w-green);
+	box-shadow: 0 6px 20px var(--w-green-glow);
+}
+.welcome-step-green:hover .welcome-step-arrow { color: var(--w-green); }
+
+.welcome-step-amber .welcome-step-badge {
+	color: var(--w-amber);
+	background-color: var(--w-amber-bg);
+	border: 1px solid var(--w-amber-ring);
+}
+.welcome-step-amber:hover,
+.welcome-step-amber:focus-visible {
+	border-color: var(--w-amber);
+	box-shadow: 0 6px 20px var(--w-amber-glow);
+}
+.welcome-step-amber:hover .welcome-step-arrow { color: var(--w-amber); }
+
+.welcome-step-rose .welcome-step-badge {
+	color: var(--w-rose);
+	background-color: var(--w-rose-bg);
+	border: 1px solid var(--w-rose-ring);
+}
+.welcome-step-rose:hover,
+.welcome-step-rose:focus-visible {
+	border-color: var(--w-rose);
+	box-shadow: 0 6px 20px var(--w-rose-glow);
+}
+.welcome-step-rose:hover .welcome-step-arrow { color: var(--w-rose); }
+
+.welcome-step-badge {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.875rem;
+	font-weight: 600;
+	padding: 0.25rem 0.55rem;
+	border-radius: 6px;
+	line-height: 1;
+	margin-top: 0.1rem;
+}
+
+.welcome-step-content {
+	flex: 1;
+}
+
+.welcome-step-title {
+	margin: 0;
+	font-size: 1.05rem;
+	font-weight: 600;
+	color: var(--w-ink);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.welcome-step-arrow {
+	font-size: 1.1rem;
+	color: var(--w-muted);
+	transition: transform 180ms ease, color 180ms ease;
+}
+
+.welcome-step:hover .welcome-step-arrow {
+	transform: translateX(4px);
+}
+
+.welcome-step-blurb {
+	margin: 0.4rem 0 0;
+	font-size: 0.9375rem;
+	color: var(--w-body);
+	line-height: 1.55;
+}
+
+.welcome-footer {
+	margin-top: 2rem;
+	padding-top: 1.75rem;
+	border-top: 1px solid var(--w-border);
+	font-size: 0.875rem;
+	color: var(--w-muted);
+	line-height: 1.6;
+}
+
+.welcome-footer code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.8125rem;
+	background-color: var(--w-code-bg);
+	color: var(--w-ink);
+	padding: 0.18rem 0.45rem;
+	border-radius: 4px;
+	border: 1px solid var(--w-border);
+}
+
+.welcome-footer a {
+	color: var(--w-link);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.welcome-footer a:hover,
+.welcome-footer a:focus-visible {
+	text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+	.welcome-page {
+		padding: 2rem 1rem 3.5rem;
+	}
+	.welcome-title {
+		font-size: 2.15rem;
+	}
+	.welcome-step {
+		padding: 1.1rem;
+		gap: 0.85rem;
+	}
+}
+
+@keyframes welcome-enter {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.welcome-header,
+.welcome-hero,
+.welcome-section-header,
+.welcome-footer {
+	animation: welcome-enter 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.welcome-header { animation-delay: 0ms; }
+.welcome-hero { animation-delay: 80ms; }
+.welcome-section-header { animation-delay: 160ms; }
+
+.welcome-step {
+	animation: welcome-enter 500ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.welcome-step:nth-child(1) { animation-delay: 240ms; }
+.welcome-step:nth-child(2) { animation-delay: 340ms; }
+.welcome-step:nth-child(3) { animation-delay: 440ms; }
+.welcome-step:nth-child(4) { animation-delay: 540ms; }
+
+.welcome-footer { animation-delay: 620ms; }
+
+@media (prefers-reduced-motion: reduce) {
+	.welcome-header,
+	.welcome-hero,
+	.welcome-section-header,
+	.welcome-step,
+	.welcome-footer {
+		animation: none;
+	}
+}
+

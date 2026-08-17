@@ -1,0 +1,19 @@
+{
+  "name": "slytetestapp",
+  "version": "1.0.0",
+  "description": "Description for slyteTestApp goes here",
+  "scripts": {
+    "version": "slyte --version",
+    "slyte": "slyte",
+    "build:watch": "slyte build --watch",
+    "build": "slyte build --production",
+    "start": "slyte serve"
+  },
+  "author": "",
+  "dependencies": {
+    "@slyte/core": "~2.0.0"
+  },
+  "devDependencies": {
+    "@slyte/cli": "~2.0.0"
+  }
+}

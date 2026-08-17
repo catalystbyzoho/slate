@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "CommonJS",
+    "jsx": "preserve",
+    "checkJs": false,
+    "paths": {
+      "/*": ["./*"],
+      "/@slyte/*" : ["./node_modules/@slyte/*"]
+    }
+  },
+  "exclude": ["dist"]
+}
