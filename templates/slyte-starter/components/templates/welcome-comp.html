@@ -1,0 +1,65 @@
+<template tag-name='welcome-comp'>
+	<section class="welcome-page">
+		<header class="welcome-header">
+			<img class="welcome-logo" src="{{slyteImport('/assets/lyte-logo.svg')}}" alt="Lyte logo" width="120" height="60" />
+		</header>
+		<main class="welcome-container">
+			<div class="welcome-hero">
+				<h1 class="welcome-title">Your Slyte app is ready.</h1>
+				<p class="welcome-lead">This page is yours to reshape. Open the guides below, generate a component, and swap this screen for something real.</p>
+			</div>
+
+			<section class="welcome-section">
+				<div class="welcome-section-header">
+					<h2>First hour</h2>
+					<p>A step-by-step path to build your first Slyte component.</p>
+				</div>
+				<div class="welcome-steps">
+					<a class="welcome-step welcome-step-blue" href="{{steps[0].url}}" target="_blank" rel="noopener">
+						<span class="welcome-step-badge">01</span>
+						<div class="welcome-step-content">
+							<h3 class="welcome-step-title">
+								<span>Skim the docs home</span>
+								<span class="welcome-step-arrow" aria-hidden="true">&rarr;</span>
+							</h3>
+							<p class="welcome-step-blurb">Get the mental model: app, router, components, data.</p>
+						</div>
+					</a>
+					<a class="welcome-step welcome-step-green" href="{{steps[1].url}}" target="_blank" rel="noopener">
+						<span class="welcome-step-badge">02</span>
+						<div class="welcome-step-content">
+							<h3 class="welcome-step-title">
+								<span>Generate something small</span>
+								<span class="welcome-step-arrow" aria-hidden="true">&rarr;</span>
+							</h3>
+							<p class="welcome-step-blurb">Use the CLI to add a component or route, then wire it here.</p>
+						</div>
+					</a>
+					<a class="welcome-step welcome-step-amber" href="{{steps[2].url}}" target="_blank" rel="noopener">
+						<span class="welcome-step-badge">03</span>
+						<div class="welcome-step-content">
+							<h3 class="welcome-step-title">
+								<span>Try one UI component</span>
+								<span class="welcome-step-arrow" aria-hidden="true">&rarr;</span>
+							</h3>
+							<p class="welcome-step-blurb">Pick a control from the UI kit and replace a static block on this page.</p>
+						</div>
+					</a>
+					<a class="welcome-step welcome-step-rose" href="{{steps[3].url}}" target="_blank" rel="noopener">
+						<span class="welcome-step-badge">04</span>
+						<div class="welcome-step-content">
+							<h3 class="welcome-step-title">
+								<span>Turn on MCP</span>
+								<span class="welcome-step-arrow" aria-hidden="true">&rarr;</span>
+							</h3>
+							<p class="welcome-step-blurb">Connect the Slyte MCP server so your editor can answer framework questions.</p>
+						</div>
+					</a>
+				</div>
+			</section>
+		</main>
+		<footer class="welcome-footer">
+			<p>Edit <code>welcome-comp</code> to customize this page. Tip: wire the <a href="{{mcpDocs}}" target="_blank" rel="noopener">Slyte MCP server</a> into your editor.</p>
+		</footer>
+	</section>
+</template>
