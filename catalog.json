@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "angular",
+      "name": "Angular",
+      "description": "Angular 15 starter app served with the serve package.",
+      "framework": "angular",
+      "tags": [
+        "example",
+        "typescript",
+        "angular"
+      ],
+      "image": null,
+      "folder": "examples/angular",
+      "license": null
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "description": "Astro 4 starter (the basics template) with TypeScript checking.",
+      "framework": "astro",
+      "tags": [
+        "example",
+        "typescript",
+        "astro"
+      ],
+      "image": null,
+      "folder": "examples/astro",
+      "license": null
+    },
+    {
+      "id": "create-react-app",
+      "name": "Create React App",
+      "description": "React 18 app bootstrapped with Create React App (react-scripts 5).",
+      "framework": "create-react-app",
+      "tags": [
+        "example",
+        "react",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/create-react-app",
+      "license": null
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "description": "Next.js 14 app with Tailwind CSS 3, bootstrapped with create-next-app.",
+      "framework": "nextjs",
+      "tags": [
+        "example",
+        "react",
+        "tailwind",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/nextjs",
+      "license": null
+    },
+    {
+      "id": "preact",
+      "name": "Preact",
+      "description": "Preact 10 app built with Vite 4.",
+      "framework": "preact",
+      "tags": [
+        "example",
+        "vite",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/preact",
+      "license": null
+    },
+    {
+      "id": "react-vite",
+      "name": "React + Vite",
+      "description": "Minimal React 18 setup on Vite 5 with HMR and ESLint rules.",
+      "framework": "react-vite",
+      "tags": [
+        "example",
+        "react",
+        "vite",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/react-vite",
+      "license": null
+    },
+    {
+      "id": "slyte",
+      "name": "Slyte",
+      "description": "Slyte 2 app with a welcome component, router and data store.",
+      "framework": "slyte",
+      "tags": [
+        "example",
+        "slyte",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/slyte",
+      "license": null
+    },
+    {
+      "id": "solidjs",
+      "name": "SolidJS",
+      "description": "SolidJS app on Vite 5.",
+      "framework": "solidjs",
+      "tags": [
+        "example",
+        "vite",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/solidjs",
+      "license": null
+    },
+    {
+      "id": "static",
+      "name": "Static site",
+      "description": "Plain HTML, CSS and JavaScript page with no build step.",
+      "framework": "static",
+      "tags": [
+        "example",
+        "html",
+        "css",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/static",
+      "license": null
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte + TypeScript",
+      "description": "Svelte with TypeScript on Vite 6.",
+      "framework": "svelte",
+      "tags": [
+        "example",
+        "typescript",
+        "vite"
+      ],
+      "image": null,
+      "folder": "examples/svelte",
+      "license": null
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "description": "Vue 3 app on Vite 5 with Vue Router.",
+      "framework": "vue",
+      "tags": [
+        "example",
+        "vite",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "examples/vue",
+      "license": null
+    },
+    {
+      "id": "material-dashboard-react",
+      "name": "Material Dashboard React",
+      "description": "Admin dashboard built on Material UI 5 and React 18, based on Creative Tim's Material Dashboard 2 React.",
+      "framework": "create-react-app",
+      "tags": [
+        "template",
+        "dashboard",
+        "react",
+        "material-ui",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "templates/material-dashboard-react",
+      "license": "MIT"
+    },
+    {
+      "id": "nextjs-starter-template",
+      "name": "Next.js starter",
+      "description": "Next.js 16 starter with React 19, TypeScript and Tailwind CSS 4.",
+      "framework": "nextjs",
+      "tags": [
+        "template",
+        "starter",
+        "react",
+        "typescript",
+        "tailwind"
+      ],
+      "image": null,
+      "folder": "templates/nextjs-starter-template",
+      "license": null
+    },
+    {
+      "id": "react-vite-starter",
+      "name": "React + Vite starter",
+      "description": "Minimal React 18 starter on Vite 5 with ESLint.",
+      "framework": "react-vite",
+      "tags": [
+        "template",
+        "starter",
+        "react",
+        "vite",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "templates/react-vite-starter",
+      "license": null
+    },
+    {
+      "id": "slyte-starter",
+      "name": "Slyte starter",
+      "description": "Slyte 2 starter with a welcome component, router and data store.",
+      "framework": "slyte",
+      "tags": [
+        "template",
+        "starter",
+        "slyte",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "templates/slyte-starter",
+      "license": null
+    },
+    {
+      "id": "vue-starter",
+      "name": "Vue starter",
+      "description": "Vue 3 starter on Vite 5 with Vue Router.",
+      "framework": "vue",
+      "tags": [
+        "template",
+        "starter",
+        "vue",
+        "vite",
+        "javascript"
+      ],
+      "image": null,
+      "folder": "templates/vue-starter",
+      "license": null
+    }
+  ]
+}
